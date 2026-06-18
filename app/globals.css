@@ -127,3 +127,22 @@
     @apply font-sans;
     }
 }
+
+.bg-hero {
+  background: 
+    radial-gradient(ellipse at 15% 50%, rgba(16, 185, 129, 0.12) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 20%, rgba(5, 150, 105, 0.08) 0%, transparent 55%),
+    radial-gradient(ellipse at 50% 80%, rgba(52, 211, 153, 0.06) 0%, transparent 50%);
+}
+.bg-emerald\/10 {
+    background-color: rgb(16 185 129 / 0.1);
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 20s linear infinite;
+}
