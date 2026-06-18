@@ -10,7 +10,7 @@ export default function HeroSection() {
       <div className="mx-auto max-w-6xl px-6 lg:px-8">
         <div className="mx-auto grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 sm:gap-y-20 lg:mx-0 lg:max-w-none lg:grid-cols-2">
           <div className="lg:pt-4 lg:pr-8">
-            <div className="lg:max-w-lg py-20">
+            <div className="lg:max-w-7xl py-20">
               <Badge className="text-sm font-medium px-4 mb-6  bg-[#059669] rounded-full">Software Enginner . React Specialist</Badge> 
               <h1 className="text-5xl md:text-7xl font-bold leading">
                 Crating <span className=" text-[#059669]">digital</span>
