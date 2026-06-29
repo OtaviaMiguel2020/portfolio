@@ -1,19 +1,32 @@
-import AboutMe from "@/components/AboutMe"
-import HeroSection from "@/components/HeroSection"
-import Marquee from "@/components/Marquee"
-import Navbar from "@/components/Navbar"
+import Galeria from "@/components/Galeria";
+import HeroSection from "@/components/HeroSection";
+import Marquee from "@/components/Marquee";
+import Navbar from "@/components/Navbar";
+import Servicos from "@/components/Servicos";
+import SobreNos from "@/components/SobreNos";
+
 
 export default function Page() {
   return (
     <div>
-      <div className="bg-hero">
-        <Navbar />
-        <HeroSection />
-      </div>
-      <div className="bg-[#f8f8f8]">
-        <Marquee />
-        <AboutMe />
-      </div>
+      <Navbar/>
+      <main>
+        <section>
+          <HeroSection/>
+        </section>
+        <section>
+        <SobreNos/>
+        </section>
+        <section>
+          <Servicos/>
+        </section>
+        <section>
+          <Galeria/>
+        </section>
+        <section>
+          <Marquee/>
+        </section>
+      </main>
     </div>
   )
 }
